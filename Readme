@@ -1,0 +1,26 @@
+# Zoho Creator: [Employee Expense Tracker]
+
+## 🚀 Live Demo
+You can access the live application here: [https://creatorapp.zohopublic.in/nidhish2410426_ssn/employee-expense-tracker/form-perma/Expense/dvgA9OZEOhgY3RkA2ehz8pPmVS9CUaVVZ5z3JsNQqHEx2OQgE7UQrC8F3dCHgHQ84y5JKqfTq1QHfszaBN7xhE8bW7fez4V2zmQ9]
+
+## 📝 Project Overview
+This application was built using **Zoho Creator** to streamline [mention the problem you solved, e.g., managing company expenses and automating approvals]. It features a user-friendly interface for data entry and real-time reporting.
+
+## ✨ Key Features
+* **Custom Forms:** Interactive data entry with field validation.
+* **Automated Workflows:** Uses **Deluge scripting** to [e.g., send email alerts for high-value entries].
+* **Dynamic Reports:** Real-time dashboards to track [e.g., total spending/inventory levels].
+
+## 🛠️ Technical Details
+### Deluge Scripting (Workflow)
+The application includes a logic layer that triggers on **Form Success**. 
+*See the full script in the `/scripts` folder of this repo.*
+
+```javascript
+// Example of the logic used:
+if(input.Amount > 500)
+{
+    sendmail [ ... ];
+}
+
+                                                         
